@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package greet;
+
+// The greeting service definition
+service Greeter {
+  // Sends a greeting and receives an echo
+  rpc EchoGreeting (GreetingRequest) returns (GreetingResponse) {}
+}
+
+// The request message containing the greeting
+message GreetingRequest {
+  string message = 1;
+}
+
+// The response message containing the echoed greeting
+message GreetingResponse {
+  string echoed_message = 1;
+}
